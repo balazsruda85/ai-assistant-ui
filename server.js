@@ -15,6 +15,15 @@ app.use(express.json());
 
 app.use(express.static(path.join(__dirname, 'public')));
 
+app.get('/health', (req, res) => {
+    res.status(200).json({
+        status: 'UP',
+        service: 'ai-assistant-ui',
+        uptime: process.uptime(),
+        timestamp: new Date().toISOString()
+    });
+});
+
 app.post('/api/chat', async (req, res) => {
 
     const { message } = req.body;
