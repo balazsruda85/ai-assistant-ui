@@ -1,0 +1,97 @@
+
+body {
+    background-color: #212121;
+    overflow: hidden;
+}
+
+.sidebar {
+    width: 250px;
+    background-color: #171717;
+    flex-shrink: 0;
+}
+
+main {
+    min-width: 0;
+}
+
+#chat-container {
+    min-height: 0;
+}
+
+.chat-input {
+    max-width: 800px;
+}
+
+.form-control {
+    background-color: #303030;
+    border-color: #424242;
+    padding: 15px;
+}
+
+.form-control:focus {
+    background-color: #303030;
+    border-color: #666666;
+    box-shadow: none;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        display: none !important;
+    }
+}
+.chat-message {
+    display: flex;
+    max-width: 800px;
+    margin: 0 auto 24px auto;
+}
+
+.chat-message.user {
+    justify-content: flex-end;
+}
+
+.chat-message.assistant {
+    justify-content: flex-start;
+}
+
+.message-bubble {
+    padding: 12px 18px;
+    border-radius: 20px;
+    max-width: 85%;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.user .message-bubble {
+    background-color: #303030;
+}
+
+.assistant .message-bubble {
+    background-color: transparent;
+}
+
+.assistant-icon {
+    font-size: 24px;
+    margin-right: 12px;
+}
+
+.typing {
+    color: #999;
+    font-style: italic;
+}
+
+#message-input {
+    color: #ffffff;
+    caret-color: #ffffff;
+}
+
+#message-input:focus {
+    color: #ffffff;
+}
+
+#message-input::placeholder {
+    color: #999999;
+}
+
+.message-bubble {
+    color: #ffffff;
+}
