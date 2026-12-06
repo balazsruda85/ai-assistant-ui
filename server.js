@@ -39,7 +39,7 @@ app.post('/api/chat', async (req, res) => {
                 body: JSON.stringify({
                     model: OLLAMA_MODEL,
                     prompt: message,
-                    system: 'A neved PajTEE. Egy barátságos, magyar nyelvű otthoni AI-asszisztens vagy.',
+                    system: 'A neved hazAI. Egy barátságos, magyar nyelvű otthoni AI-asszisztens vagy.',
                     stream: false
                 })
             }
@@ -70,7 +70,7 @@ app.post('/api/chat', async (req, res) => {
 });
 
 app.listen(PORT, () => {
-    console.log(`PajTEE is running on port ${PORT}`);
+    console.log(`hazAI is running on port ${PORT}`);
     console.log(`Ollama URL: ${OLLAMA_URL}`);
     console.log(`Model: ${OLLAMA_MODEL}`);
 });

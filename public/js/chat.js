@@ -1,4 +1,4 @@
-console.log('PajTEE chat.js loaded');
+console.log('hazAI chat.js loaded');
 const form = document.getElementById('chat-form');
 const input = document.getElementById('message-input');
 const chatContainer = document.getElementById('chat-container');
