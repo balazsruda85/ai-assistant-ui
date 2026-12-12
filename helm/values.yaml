@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: ghcr.io/balazsruda85/ai-assistant-ui
-  tag: "0.3.0"
+  tag: 0.3.0
   pullPolicy: IfNotPresent
 
 imagePullSecrets:
