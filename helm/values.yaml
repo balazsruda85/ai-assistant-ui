@@ -17,6 +17,7 @@ env:
   NODE_ENV: "production"
   OLLAMA_URL: "http://ollama:11434"
   OLLAMA_MODEL: "qwen2.5:7b"
+  CAMERA_AGENT_URL: "http://camera-agent.ai-platform.svc.cluster.local:8080"
 
 resources:
   requests:

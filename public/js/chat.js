@@ -115,11 +115,35 @@ form.addEventListener('submit', async (event) => {
         }
 
         const data = await response.json();
+        console.log('Reply:', data.reply);
+        console.log('Image length:', data.image?.length);
 
         loading.remove();
 
-        // AI válasz megjelenítése
-        await typeMessage(data.reply, 15);
+// AI válasz megjelenítése
+        const messageElement = await typeMessage(data.reply, 15);
+
+// Kamerakép megjelenítése
+        if (data.image) {
+
+            const bubble = messageElement.querySelector('.message-bubble');
+
+            const img = document.createElement('img');
+
+            img.src = `data:image/jpeg;base64,${data.image}`;
+            img.alt = 'Camera snapshot';
+
+            img.style.display = 'block';
+            img.style.maxWidth = '100%';
+            img.style.borderRadius = '8px';
+            img.style.marginTop = '12px';
+
+            img.onload = scrollToBottom;
+
+            bubble.appendChild(img);
+
+            scrollToBottom();
+        }
 
     } catch (error) {
 

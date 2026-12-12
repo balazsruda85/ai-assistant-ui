@@ -6,8 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="c162a70d-321c-4170-b7c3-d3336e8bb59b" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/helm/templates/deployment.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/helm/templates/deployment.yaml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/helm/values.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/helm/values.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/js/chat.js" beforeDir="false" afterPath="$PROJECT_DIR$/public/js/chat.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/server.js" beforeDir="false" afterPath="$PROJECT_DIR$/server.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -20,61 +20,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.00000000000267" />
-      <entry key="S10" value="1.0000070898116225" />
-      <entry key="S30" value="1.1473985152331379" />
-      <entry key="S60" value="3.020915779111966" />
-      <entry key="M2" value="10.491364304384776" />
-      <entry key="M5" value="42.18774110387467" />
-      <entry key="M10" value="96.20618224566373" />
-      <entry key="M15" value="139.55133945961492" />
-      <entry key="M30" value="223.08396186401538" />
-      <entry key="H1" value="299.53536632256345" />
-      <entry key="H2" value="354.79658843612725" />
-      <entry key="H4" value="388.72135746374556" />
-      <entry key="D1" value="421.0367074756054" />
-      <entry key="W1" value="426.99438161993584" />
+      <entry key="MS100" value="1.0017481784231341" />
+      <entry key="MS500" value="1.3266104431257824" />
+      <entry key="S2" value="2.4639320489662797" />
+      <entry key="S5" value="3.2148345144644823" />
+      <entry key="S10" value="3.57056418980587" />
+      <entry key="S30" value="3.8476719110201287" />
+      <entry key="S60" value="3.922657825275567" />
+      <entry key="M2" value="4.018256082805047" />
+      <entry key="M5" value="10.06143674638235" />
+      <entry key="M10" value="42.424742814807956" />
+      <entry key="M15" value="82.76954696883465" />
+      <entry key="M30" value="183.3736956851646" />
+      <entry key="H1" value="292.74926912624363" />
+      <entry key="H2" value="379.10894906663583" />
+      <entry key="H4" value="434.6217863423075" />
+      <entry key="D1" value="489.07665541452087" />
+      <entry key="W1" value="499.2740377235724" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.4393225349361376E-231" />
-      <entry key="S2" value="1.9477783366159758E-58" />
-      <entry key="S5" value="8.237886660599253E-24" />
-      <entry key="S10" value="2.8701718869432307E-12" />
-      <entry key="S30" value="1.4211389881920204E-4" />
-      <entry key="S60" value="0.011944694870165069" />
-      <entry key="M2" value="0.11755061244758963" />
-      <entry key="M5" value="0.6973232316355631" />
-      <entry key="M10" value="1.5665927615474964" />
-      <entry key="M15" value="2.1129154614143664" />
-      <entry key="M30" value="2.8889731571306405" />
-      <entry key="H1" value="3.3943274155391863" />
-      <entry key="H2" value="3.683403854942024" />
-      <entry key="H4" value="3.8380961982687123" />
-      <entry key="D1" value="3.972500503145413" />
-      <entry key="W1" value="3.9960586784503227" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.3948651444469568E-186" />
+      <entry key="S5" value="4.54792075583526E-75" />
+      <entry key="S10" value="6.743827367183552E-38" />
+      <entry key="S30" value="4.070635705985591E-13" />
+      <entry key="S60" value="6.430133507448224E-7" />
+      <entry key="M2" value="8.749346186050745E-4" />
+      <entry key="M5" value="0.09466309627824482" />
+      <entry key="M10" value="0.6009680436799844" />
+      <entry key="M15" value="1.180264886449706" />
+      <entry key="M30" value="2.392449838615107" />
+      <entry key="H1" value="3.445916363558488" />
+      <entry key="H2" value="4.147114638826591" />
+      <entry key="H4" value="4.552620391226299" />
+      <entry key="D1" value="4.922343757252982" />
+      <entry key="W1" value="4.988827964697138" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9460576467255959" />
-      <entry key="MS500" value="0.9889709163809315" />
-      <entry key="S2" value="0.9972312513520695" />
-      <entry key="S5" value="0.9988915792663494" />
-      <entry key="S10" value="0.9994527247771265" />
-      <entry key="S30" value="1.1473454242262027" />
-      <entry key="S60" value="3.0325543178456384" />
-      <entry key="M2" value="10.607671854194287" />
-      <entry key="M5" value="42.881173788134554" />
-      <entry key="M10" value="97.76786144080731" />
-      <entry key="M15" value="141.65958364375396" />
-      <entry key="M30" value="225.96935115859745" />
-      <entry key="H1" value="302.92730277393514" />
-      <entry key="H2" value="358.47856009869446" />
-      <entry key="H4" value="392.5586601821401" />
-      <entry key="D1" value="425.00906288882715" />
-      <entry key="W1" value="430.99041922463846" />
+      <entry key="MS100" value="0.04941841655022286" />
+      <entry key="MS500" value="0.7048935499676089" />
+      <entry key="S2" value="2.085255891329741" />
+      <entry key="S5" value="3.003882534775527" />
+      <entry key="S10" value="3.4507089469911554" />
+      <entry key="S30" value="3.8039449821343707" />
+      <entry key="S60" value="3.900281450829819" />
+      <entry key="M2" value="4.007797609589042" />
+      <entry key="M5" value="10.150973064605767" />
+      <entry key="M10" value="43.021541533783896" />
+      <entry key="M15" value="83.94572432152147" />
+      <entry key="M30" value="185.7625354930474" />
+      <entry key="H1" value="296.19251933311" />
+      <entry key="H2" value="383.2543732230729" />
+      <entry key="H4" value="439.17344158729765" />
+      <entry key="D1" value="493.99881804747565" />
+      <entry key="W1" value="504.2628392607651" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -86,33 +86,46 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/bruda/Desktop/sourceCodes/rb-pajtee-ui&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/bruda/Desktop/sourceCodes/rb-pajtee-ui",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/public/css" />
     </key>
   </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="rb-pajtee-ui" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="rb-pajtee-ui" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
