@@ -1,0 +1,19 @@
+apiVersion: networking.istio.io/v1
+kind: VirtualService
+metadata:
+  name: ai-assistant-ui
+  namespace: ai-platform
+spec:
+  hosts:
+    - "ai-assistant.ai-lab.local"
+  gateways:
+    - ai-gateway
+  http:
+    - match:
+        - uri:
+            prefix: /
+      route:
+        - destination:
+            host: ai-assistant-ui.ai-platform.svc.cluster.local
+            port:
+              number: 80
