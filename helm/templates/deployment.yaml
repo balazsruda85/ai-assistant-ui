@@ -20,8 +20,8 @@ spec:
       labels:
         app.kubernetes.io/name: {{ .Chart.Name }}
         app.kubernetes.io/instance: {{ .Release.Name }}
-        app: { { .Release.Name } }
-        version: { { .Values.image.tag | quote } }
+        app: {{ .Release.Name }}
+        version: {{ .Values.image.tag | quote }}
 
 
 
