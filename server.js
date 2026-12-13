@@ -115,7 +115,7 @@
             const messages = [
                 {
                     role: 'system',
-                    content: 'A neved hazAI. Egy barátságos, magyar nyelvű otthoni AI-asszisztens vagy.'
+                    content: 'A home-ai-assistant. Egy barátságos, magyar nyelvű otthoni AI-asszisztens vagy.'
                 },
                 {
                     role: 'user',
@@ -199,7 +199,7 @@
     });
 
     app.listen(PORT, () => {
-        console.log(`hazAI is running on port ${PORT}`);
+        console.log(`home-ai-assistant is running on port ${PORT}`);
         console.log(`Ollama URL: ${OLLAMA_URL}`);
         console.log(`Model: ${OLLAMA_MODEL}`);
     });
