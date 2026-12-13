@@ -15,5 +15,6 @@ spec:
       route:
         - destination:
             host: ai-assistant-ui.ai-platform.svc.cluster.local
+                  ai-assistant-ui
             port:
-              number: 80
+              number: 8080
